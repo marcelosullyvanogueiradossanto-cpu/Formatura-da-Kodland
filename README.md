@@ -1,4 +1,4 @@
-# 🌍 Formatura Kodland
+# 🌍 Kodland
 
 ## 📌 Sobre o projeto
 
@@ -8,7 +8,7 @@ Projeto da formatura.
 
 **Qual problema relacionado às mudanças climáticas o projeto pretende abordar?**
 
-O aumento das ondas de calor causadas pelas mudanças climáticas, prejudicam a saúde da população e aumentam o consumo de energia.
+O aumento das ondas de calor causadas pelas mudanças climáticas, prejudicam a saúde da população.
 
 **Por que você escolheu esse problema?**
 
@@ -22,17 +22,17 @@ O objetivo é fazer com que as pessoas percebam o que está acontecendo com o no
 
 **Quem é o público-alvo?**
 
-[Descreva quem poderá utilizar ou se beneficiar da solução.]
+Em geral
 
 **Como o projeto poderá ajudar?**
 
-Podera co
+Poderá ajudar a incentivar as pessoas a mudarem, levando essas informações para outros lugares.
 
 ## 💡 Solução proposta
 
 **Como o programa funcionará?**
 
-[Descreva a ideia e como o usuário irá interagir com ela.]
+O leitor verá o enunciado e pensará em como isso é importante.
 
 **Quais serão as principais funcionalidades?**
 
